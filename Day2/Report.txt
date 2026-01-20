@@ -1,0 +1,9 @@
+This report is a Power-BI Dasktop interface displaying a visual representation of the datas.
+ 
+FACT Vs.DIMENSION LOGIC:
+          
+   The notes specify that fact tables describes events-what happened,which explains why the dashboard tracks quantitative metrics.
+
+DOMINANT CATEGORIES:
+
+   While main course and snacks shows the highest quantity these categories likely represent the core revenue dreives for the business.
